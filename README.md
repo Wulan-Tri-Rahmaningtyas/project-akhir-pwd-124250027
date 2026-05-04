@@ -1,0 +1,2 @@
+# project-akhir-pwd-124250027
+Sistem Penghitungan Rata-rata Nilai Siswa dan Prediksi Peluang Lolos SNBP di UPNVYK
